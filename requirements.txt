@@ -1,6 +1,5 @@
 kurigram
 tgcrypto
-pytz
 motor
 aiohttp
 requests
